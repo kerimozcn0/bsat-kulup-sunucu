@@ -1,0 +1,2 @@
+drwxrwxr-x 2 kerimozcn0 kulup 4096 Dec 20 21:50 /srv/kulup
+kulup:x:1001:kerimozcn0
