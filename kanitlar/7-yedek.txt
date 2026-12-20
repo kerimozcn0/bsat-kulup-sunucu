@@ -1,0 +1,4 @@
+total 4.0K
+-rw-r--r-- 1 kerimozcn0 kerimozcn0 447 Dec 20 22:10 kulup-2026-12-20.tar.gz
+srv/kulup/
+srv/kulup/index.html
